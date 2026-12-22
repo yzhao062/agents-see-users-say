@@ -1,0 +1,20 @@
+# Survey Data Dictionary
+
+Data dictionary for the per-tool label files in `$WTA_ARTIFACTS/api-survey-2026-10-12/data/U1.jsonl` through `U8.jsonl` (436 JSON Lines records total: 272 in `U1`–`U6`, 146 in `U7`, and 18 in `U8`). Each line is one JSON object representing one lookup tool (or upstream endpoint in `U8`), recording what the agent sees after any wrapper code. See [coding_instructions.md](coding_instructions.md) for the exact coding prompt and assigned sources.
+
+| Field | Allowed values (as observed in `U1.jsonl`–`U8.jsonl`) | Meaning |
+|---|---|---|
+| `unit` | String: `"U1"`, `"U2"`, `"U3"`, `"U4"`, `"U5"`, `"U6"`, `"U7"`, `"U8"` | Coding unit identifier (`U1`–`U6`: MCP servers and agent toolkits; `U7`: agent benchmarks; `U8`: upstream REST/GraphQL API reference endpoints). |
+| `source` | String: `"owner/repo@<short commit>"` (23 pinned repositories in `U1`–`U7`) or official documentation URL (18 endpoints in `U8`) | Git repository and short commit hash (or API documentation URL) from which the tool implementation was read. |
+| `server` | String (78 distinct server, toolkit, benchmark domain/API, or upstream API names) | Name of the MCP server, app, toolkit, benchmark environment/API class, or upstream API. |
+| `tool` | String (397 distinct tool or endpoint names) | Name of the lookup tool (or upstream API endpoint in `U8`). |
+| `kind` | String: `"list"`, `"search"`, `"lookup_by_name"`, `"other"` (`U8` uses `"list"` and `"search"`) | Lookup category: listing records, searching by query/filter, looking up by name, or other lookup. |
+| `can_return_multiple` | Boolean: `true`, `false` | Whether the tool's output can return multiple matching records (`true`: 417 rows; `false`: 19 rows). |
+| `result_cap` | String: `"none"`, `"first_match"`, `"top_k:<k>"` (`<k>` in {3, 4, 5, 10, 12, 20, 25, 30, 50, 100, 1000, 2000, 5000, 100000}), `"page:<default page size>"` (size in {5, 10, 20, 25, 30, 50, 100, 200, 250, 500, 2000}), `"unknown"` | Result cap applied to the returned output; a default page size counts as a cap even if a parameter can raise it. (`reaggregate_2026_10_13.py` re-codes 9 unique-key `first_match` rows to `"none"`.) |
+| `cap_stated_in_description` | Boolean: `true`, `false` | Whether the tool's description states the result limit or cap (`true`: 19 rows; `false`: 417 rows). |
+| `description_quote` | String: quoted sentence from the tool description, or `""` (16 distinct quotes over 19 rows; `""` in the other 417) | The tool description sentence about results or limits, or `""` when none is present. |
+| `agent_visible_signal` | List of strings from `["total_count", "has_more", "next_cursor_or_token", "truncation_notice", "none"]` (observed: `["none"]`, 4 singletons, 5 pairs, and `["total_count", "has_more", "next_cursor_or_token"]`) | Completeness signal(s) visible to the agent in the tool's output after wrapper code; `["none"]` if no completeness signal is shown (a count equal to the returned page length is coded as `["none"]`). |
+| `more_results_reachable` | String: `"pagination_param"`, `"limit_param_only"`, `"query_refinement_only"`, `"no"` | Whether and how the agent can obtain further matching results beyond the cap (via a pagination cursor/page/offset parameter, only by raising a limit parameter, only by refining the query, or not at all). |
+| `upstream_signal_dropped` | String: `"yes"`, `"no"`, `"na"`, `"unknown"` | `"yes"` if the upstream API returns a completeness signal (`total`, `has_more`, next token) that the tool's output omits; `"no"` if not dropped; `"na"` if there is no upstream API (including `U7` benchmarks and `U8` upstream docs); or `"unknown"`. |
+| `evidence` | String: repository-relative file path and line numbers, or documentation URL in `U8` (383 distinct values) | Source location(s) supporting the `result_cap` and `agent_visible_signal` fields. |
+| `notes` | String (372 distinct one-sentence summaries) | One short sentence summarizing the tool's lookup, cap, pagination, or signal behavior. |

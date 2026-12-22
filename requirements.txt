@@ -4,7 +4,7 @@ pandas
 matplotlib
 pytest
 
-# Calling models (only needed to run agents)
+# Calling models; the tau-bench analyses also import boto3 through taucollide/run_tau.py
 openai
 boto3
 

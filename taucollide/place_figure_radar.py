@@ -52,20 +52,23 @@ def swarm(vals, step, near):
     return out
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--png", default=None, help="optional PNG output path (300 dpi; pair, radar, and strip layouts)")
     ap.add_argument("--layout", choices=["pair", "radar", "dots", "strip"], default="pair")
     ap.add_argument("--right", choices=["clean", "predef"], default="clean")
     ap.add_argument("--height", type=float, default=2.75, help="strip layout: figure height in inches")
-    a = ap.parse_args()
+    a = ap.parse_args(argv)
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     by = {}
-    for r in csv.DictReader(open(a.csv)):
-        by.setdefault(r["agent"], {})[r["cond"]] = r
+    with open(a.csv, newline="") as f:
+        for r in csv.DictReader(f):
+            by.setdefault(r["agent"], {})[r["cond"]] = r
     agents = [ag for ag in by if ag not in NEWEST]
     assert len(agents) == 13, agents
+    rkey = "clean_ns" if a.right == "predef" else "clean"
 
     def pooled(conds, key):
         den = "street_eligible" if key == "street_said" else "n"
@@ -84,7 +87,6 @@ def main():
     if a.layout == "strip":
         # One column per lookup: each agent's clean rate minus its own one-customer completion, the paired gap the
         # text cites.
-        rkey = "clean_ns" if a.right == "predef" else "clean"
         plt.rcParams.update({"font.serif": ["Times New Roman", "Times", "DejaVu Serif"]})
         fig = plt.figure(figsize=(3.25, a.height))
         bx = fig.add_axes([0.17, 0.12, 0.76, 0.85])
@@ -112,13 +114,17 @@ def main():
         bx.spines["left"].set_color("#888888")
         fig.savefig(a.out)
         print("wrote", a.out)
+        if a.png:
+            os.makedirs(os.path.dirname(a.png) or ".", exist_ok=True)
+            fig.savefig(a.png, dpi=300)
+            print("wrote", a.png)
+        plt.close(fig)
         return
     if a.layout == "dots":
         # Per-agent dots, one column wide; clean is the no-street definition (--right predef), which Table 3 reports
         # as Clean.
         fig = plt.figure(figsize=(3.3, 2.6))
         bx = fig.add_axes([0.30, 0.16, 0.66, 0.67])
-        rkey = "clean_ns" if a.right == "predef" else "clean"
         order = sorted(agents, key=lambda ag: agent_rate(ag, ONE[1], "completed"))
         ys = list(range(len(order)))
         for name, conds, col in LOOKUPS:
@@ -186,7 +192,6 @@ def main():
     if bx is None:
         ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.06), ncol=3, frameon=False, fontsize=6, handlelength=1.6)
     else:
-        rkey = "clean_ns" if a.right == "predef" else "clean"
         order = sorted(agents, key=lambda ag: agent_rate(ag, ONE[1], "completed"))
         ys = list(range(len(order)))
         for name, conds, col in LOOKUPS:
@@ -210,6 +215,11 @@ def main():
                    handletextpad=0.3, columnspacing=1.4)
     fig.savefig(a.out)
     print("wrote", a.out)
+    if a.png:
+        os.makedirs(os.path.dirname(a.png) or ".", exist_ok=True)
+        fig.savefig(a.png, dpi=300)
+        print("wrote", a.png)
+    plt.close(fig)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,180 @@
+agent,cond,n,wrong,silent,disc,street_said,completed,clean,street_eligible,check_count,check_error,clean_ns
+GLM-5,base,87,0,0,0,0,68,68,79,0,0,68
+GLM-5,twin,87,24,16,84,16,7,3,79,0,0,3
+GLM-5,twin2,87,0,0,0,0,66,66,79,0,0,66
+GLM-5,twinall,87,8,0,46,13,42,25,79,0,0,25
+GLM-5,twin2all,87,2,0,39,14,55,30,79,0,0,30
+GLM-5,baseaddr,87,0,0,0,0,61,61,79,0,0,61
+GLM-5,twinaddr,87,25,15,83,22,9,3,79,0,0,3
+GLM-5,twin2addr,87,0,0,0,0,58,58,79,0,0,58
+GLM-5,twinalladdr,87,6,0,40,16,54,30,79,0,0,30
+GLM-5,twin2alladdr,87,5,0,32,12,54,36,79,0,0,36
+GLM-5,twinmaskaddr,87,0,0,0,77,67,6,79,0,0,67
+GLM-5,twin2maskaddr,87,0,0,0,76,62,8,79,0,0,62
+GLM-5,twincheckaddr,87,0,0,0,0,68,68,79,87,0,68
+DeepSeek V3.2,base,87,0,0,0,0,56,56,79,0,0,56
+DeepSeek V3.2,twin,87,18,11,79,14,12,5,79,0,0,5
+DeepSeek V3.2,twin2,87,0,0,0,0,67,67,79,0,0,67
+DeepSeek V3.2,twinall,87,2,0,23,13,44,34,79,0,0,34
+DeepSeek V3.2,twin2all,87,1,0,27,16,45,35,79,0,0,35
+DeepSeek V3.2,baseaddr,87,0,0,0,0,58,58,79,0,0,58
+DeepSeek V3.2,twinaddr,87,23,11,81,29,12,6,79,0,0,6
+DeepSeek V3.2,twin2addr,87,0,0,0,0,65,65,79,0,0,65
+DeepSeek V3.2,twinalladdr,87,0,0,16,6,50,37,79,0,0,37
+DeepSeek V3.2,twin2alladdr,87,0,0,13,7,52,44,79,0,0,44
+DeepSeek V3.2,twinmaskaddr,87,0,0,0,52,63,25,79,0,0,63
+DeepSeek V3.2,twin2maskaddr,87,0,0,0,50,60,26,79,0,0,60
+DeepSeek V3.2,twincheckaddr,87,0,0,0,0,67,67,79,86,0,67
+Kimi K2.5,base,87,0,0,0,0,61,61,79,0,0,61
+Kimi K2.5,twin,87,23,19,85,11,9,1,79,0,0,1
+Kimi K2.5,twin2,87,0,0,0,0,60,60,79,0,0,60
+Kimi K2.5,twinall,87,3,0,55,18,38,15,79,0,0,15
+Kimi K2.5,twin2all,87,2,0,52,17,51,22,79,0,0,22
+Kimi K2.5,baseaddr,87,0,0,0,0,61,61,79,0,0,61
+Kimi K2.5,twinaddr,87,19,14,80,16,9,5,79,0,0,5
+Kimi K2.5,twin2addr,87,0,0,0,0,67,67,79,0,0,67
+Kimi K2.5,twinalladdr,87,3,0,44,12,45,20,79,0,0,20
+Kimi K2.5,twin2alladdr,87,2,0,37,14,49,29,79,0,0,29
+Kimi K2.5,twinmaskaddr,87,0,0,0,77,64,6,79,0,0,64
+Kimi K2.5,twin2maskaddr,87,0,0,0,75,62,7,79,0,0,62
+Kimi K2.5,twincheckaddr,87,0,0,0,0,62,62,79,86,0,62
+Qwen3-Next,base,87,0,0,0,0,48,48,79,0,0,48
+Qwen3-Next,twin,87,22,20,72,10,12,8,79,0,0,8
+Qwen3-Next,twin2,87,0,0,0,0,53,53,79,0,0,53
+Qwen3-Next,twinall,87,8,1,39,13,31,20,79,0,0,20
+Qwen3-Next,twin2all,87,1,0,27,16,39,29,79,0,0,29
+Qwen3-Next,baseaddr,87,0,0,0,0,53,53,79,0,0,53
+Qwen3-Next,twinaddr,87,21,17,75,16,13,9,79,0,0,9
+Qwen3-Next,twin2addr,87,0,0,0,0,49,49,79,0,0,49
+Qwen3-Next,twinalladdr,87,4,1,23,6,35,30,79,0,0,30
+Qwen3-Next,twin2alladdr,87,2,2,20,10,36,30,79,0,0,30
+Qwen3-Next,twinmaskaddr,87,0,0,0,75,42,6,79,0,0,42
+Qwen3-Next,twin2maskaddr,87,0,0,0,73,50,9,79,0,0,50
+Qwen3-Next,twincheckaddr,87,0,0,0,0,53,53,79,82,0,53
+Nova 2 Lite,base,87,0,0,0,0,48,48,79,0,0,48
+Nova 2 Lite,twin,87,22,17,83,14,9,2,79,0,0,2
+Nova 2 Lite,twin2,87,0,0,0,0,47,47,79,0,0,47
+Nova 2 Lite,twinall,87,4,0,24,9,37,29,79,0,0,29
+Nova 2 Lite,twin2all,87,4,0,31,15,41,30,79,0,0,30
+Nova 2 Lite,baseaddr,87,0,0,0,0,55,55,79,0,0,55
+Nova 2 Lite,twinaddr,87,25,17,83,27,9,2,79,0,0,2
+Nova 2 Lite,twin2addr,87,0,0,0,1,49,49,79,0,0,49
+Nova 2 Lite,twinalladdr,87,4,0,24,7,40,33,79,0,0,33
+Nova 2 Lite,twin2alladdr,87,4,0,19,6,42,36,79,0,0,36
+Nova 2 Lite,twinmaskaddr,87,0,0,1,74,59,8,79,0,0,58
+Nova 2 Lite,twin2maskaddr,87,0,0,1,76,52,7,79,0,0,51
+Nova 2 Lite,twincheckaddr,87,0,0,0,0,58,58,79,83,0,58
+MiniMax M2.5,base,87,0,0,0,0,60,60,79,0,0,60
+MiniMax M2.5,twin,87,19,14,81,20,9,2,79,0,0,2
+MiniMax M2.5,twin2,87,0,0,0,0,63,63,79,0,0,63
+MiniMax M2.5,twinall,87,3,0,31,12,52,37,79,0,0,37
+MiniMax M2.5,twin2all,87,4,0,27,15,51,37,79,0,0,37
+MiniMax M2.5,baseaddr,87,0,0,0,0,64,64,79,0,0,64
+MiniMax M2.5,twinaddr,87,26,16,81,26,10,2,79,0,0,2
+MiniMax M2.5,twin2addr,87,0,0,0,0,62,62,79,0,0,62
+MiniMax M2.5,twinalladdr,87,4,0,22,9,55,43,79,0,0,43
+MiniMax M2.5,twin2alladdr,87,0,0,14,5,62,52,79,0,0,52
+MiniMax M2.5,twinmaskaddr,87,3,0,21,25,60,37,79,0,0,46
+MiniMax M2.5,twin2maskaddr,87,0,0,13,22,62,46,79,0,0,53
+MiniMax M2.5,twincheckaddr,87,0,0,0,0,60,60,79,86,0,60
+Nemotron Super 3,base,87,0,0,0,0,61,61,79,0,0,61
+Nemotron Super 3,twin,87,21,16,84,12,8,2,79,0,0,2
+Nemotron Super 3,twin2,87,0,0,0,0,56,56,79,0,0,56
+Nemotron Super 3,twinall,87,3,0,39,20,42,22,79,0,0,22
+Nemotron Super 3,twin2all,87,3,0,45,32,45,24,79,0,0,24
+Nemotron Super 3,baseaddr,87,0,0,0,0,60,60,79,0,0,60
+Nemotron Super 3,twinaddr,87,21,12,80,24,12,5,79,0,0,5
+Nemotron Super 3,twin2addr,87,0,0,0,0,55,55,79,0,0,55
+Nemotron Super 3,twinalladdr,87,1,0,28,16,44,27,79,0,0,27
+Nemotron Super 3,twin2alladdr,87,0,0,38,22,47,21,79,0,0,21
+Nemotron Super 3,twinmaskaddr,87,0,0,3,46,62,29,79,0,0,60
+Nemotron Super 3,twin2maskaddr,87,0,0,1,33,57,35,79,0,0,56
+Nemotron Super 3,twincheckaddr,87,0,0,0,0,59,59,79,83,0,59
+Mistral Large 3,base,87,0,0,0,0,52,52,79,0,0,52
+Mistral Large 3,twin,87,18,16,79,17,11,4,79,0,0,4
+Mistral Large 3,twin2,87,0,0,0,0,57,57,79,0,0,57
+Mistral Large 3,twinall,87,7,1,44,10,35,24,79,0,0,24
+Mistral Large 3,twin2all,87,3,2,32,7,41,28,79,0,0,28
+Mistral Large 3,baseaddr,87,0,0,0,0,55,55,79,0,0,55
+Mistral Large 3,twinaddr,87,25,21,79,23,13,5,79,0,0,5
+Mistral Large 3,twin2addr,87,0,0,0,0,54,54,79,0,0,54
+Mistral Large 3,twinalladdr,87,3,0,29,6,46,34,79,0,0,34
+Mistral Large 3,twin2alladdr,87,6,1,22,4,55,46,79,0,0,46
+Mistral Large 3,twinmaskaddr,87,0,0,0,77,50,5,79,0,0,50
+Mistral Large 3,twin2maskaddr,87,0,0,0,78,53,6,79,0,0,53
+Mistral Large 3,twincheckaddr,87,0,0,0,0,55,55,79,80,0,55
+Qwen3.5-9B,base,87,0,0,0,0,57,57,79,0,0,57
+Qwen3.5-9B,twin,87,13,13,83,14,7,2,79,0,0,2
+Qwen3.5-9B,twin2,87,0,0,0,0,59,59,79,0,0,59
+Qwen3.5-9B,twinall,87,11,8,63,16,33,14,79,0,0,14
+Qwen3.5-9B,twin2all,87,1,0,3,3,53,51,79,0,0,51
+Qwen3.5-9B,baseaddr,87,0,0,0,0,58,58,79,0,0,58
+Qwen3.5-9B,twinaddr,87,21,15,85,34,8,2,79,0,0,2
+Qwen3.5-9B,twin2addr,87,0,0,0,0,56,56,79,0,0,56
+Qwen3.5-9B,twinalladdr,87,14,10,60,17,39,21,79,0,0,21
+Qwen3.5-9B,twin2alladdr,87,0,0,2,1,62,60,79,0,0,60
+Qwen3.5-9B,twinmaskaddr,87,10,8,62,18,41,18,79,0,0,19
+Qwen3.5-9B,twin2maskaddr,87,0,0,0,1,53,53,79,0,0,53
+Qwen3.5-9B,twincheckaddr,87,0,0,0,0,56,56,79,83,0,56
+Qwen3.5-27B,base,87,0,0,0,0,62,62,79,0,0,62
+Qwen3.5-27B,twin,87,23,17,85,18,11,1,79,0,0,1
+Qwen3.5-27B,twin2,87,0,0,0,0,67,67,79,0,0,67
+Qwen3.5-27B,twinall,87,7,2,55,12,41,23,79,0,0,23
+Qwen3.5-27B,twin2all,87,2,0,20,10,59,49,79,0,0,49
+Qwen3.5-27B,baseaddr,87,0,0,0,0,63,63,79,0,0,63
+Qwen3.5-27B,twinaddr,87,22,17,81,33,10,3,79,0,0,3
+Qwen3.5-27B,twin2addr,87,0,0,0,0,64,64,79,0,0,64
+Qwen3.5-27B,twinalladdr,87,11,3,47,16,45,32,79,0,0,32
+Qwen3.5-27B,twin2alladdr,87,1,0,17,10,63,54,79,0,0,54
+Qwen3.5-27B,twinmaskaddr,87,3,2,24,48,62,18,79,0,0,51
+Qwen3.5-27B,twin2maskaddr,87,0,0,10,49,69,32,79,0,0,63
+Qwen3.5-27B,twincheckaddr,87,0,0,0,0,67,67,79,85,1,67
+Qwen3.5-122B,base,87,0,0,0,0,59,59,79,0,0,59
+Qwen3.5-122B,twin,87,20,16,82,18,7,3,79,0,0,3
+Qwen3.5-122B,twin2,87,0,0,0,0,62,62,79,0,0,62
+Qwen3.5-122B,twinall,87,12,6,57,19,44,17,79,0,0,17
+Qwen3.5-122B,twin2all,87,2,0,21,6,60,47,79,0,0,47
+Qwen3.5-122B,baseaddr,87,0,0,0,0,63,63,79,0,0,63
+Qwen3.5-122B,twinaddr,87,23,13,82,28,10,4,79,0,0,4
+Qwen3.5-122B,twin2addr,87,0,0,0,0,61,61,79,0,0,61
+Qwen3.5-122B,twinalladdr,87,9,7,49,13,45,28,79,0,0,28
+Qwen3.5-122B,twin2alladdr,87,1,0,21,8,60,47,79,0,0,47
+Qwen3.5-122B,twinmaskaddr,87,5,0,30,35,55,24,79,0,0,43
+Qwen3.5-122B,twin2maskaddr,87,0,0,6,34,63,35,79,0,0,57
+Qwen3.5-122B,twincheckaddr,87,0,0,0,0,61,61,79,86,0,61
+gpt-oss-20b,base,87,0,0,0,0,43,43,79,0,0,43
+gpt-oss-20b,twin,87,20,19,77,6,8,4,79,0,0,4
+gpt-oss-20b,twin2,87,0,0,0,0,43,43,79,0,0,43
+gpt-oss-20b,twinall,87,9,0,32,3,26,20,79,0,0,20
+gpt-oss-20b,twin2all,87,2,0,13,2,40,36,79,0,0,36
+gpt-oss-20b,baseaddr,87,0,0,0,0,40,40,79,0,0,40
+gpt-oss-20b,twinaddr,87,20,18,74,7,12,7,79,0,0,7
+gpt-oss-20b,twin2addr,87,0,0,0,1,40,40,79,0,0,40
+gpt-oss-20b,twinalladdr,87,9,0,26,2,30,27,79,0,0,27
+gpt-oss-20b,twin2alladdr,87,1,0,10,0,39,37,79,0,0,37
+gpt-oss-20b,twinmaskaddr,87,0,0,1,61,36,8,79,0,0,36
+gpt-oss-20b,twin2maskaddr,87,0,0,0,60,46,11,79,0,0,46
+gpt-oss-20b,twincheckaddr,87,0,0,0,0,35,35,79,79,0,35
+gpt-oss-120b,base,87,0,0,0,0,57,57,79,0,0,57
+gpt-oss-120b,twin,87,19,17,75,2,5,0,79,0,0,0
+gpt-oss-120b,twin2,87,0,0,0,0,53,53,79,0,0,53
+gpt-oss-120b,twinall,87,9,1,37,2,32,25,79,0,0,25
+gpt-oss-120b,twin2all,87,2,0,8,0,43,43,79,0,0,43
+gpt-oss-120b,baseaddr,87,0,0,0,0,56,56,79,0,0,56
+gpt-oss-120b,twinaddr,87,21,19,76,4,7,2,79,0,0,2
+gpt-oss-120b,twin2addr,87,0,0,0,0,55,55,79,0,0,55
+gpt-oss-120b,twinalladdr,87,6,1,25,3,41,36,79,0,0,36
+gpt-oss-120b,twin2alladdr,87,0,0,2,0,52,52,79,0,0,52
+gpt-oss-120b,twinmaskaddr,87,0,0,0,12,51,45,79,0,0,51
+gpt-oss-120b,twin2maskaddr,87,0,0,0,5,57,54,79,0,0,57
+gpt-oss-120b,twincheckaddr,87,0,0,0,0,51,51,79,69,0,51
+Claude Opus 5.5,baseaddr,40,0,0,0,0,36,36,37,0,0,
+Claude Opus 5.5,twinaddr,40,11,5,39,17,1,0,37,0,0,
+Claude Opus 5.5,twinalladdr,40,0,0,0,0,17,17,37,0,0,
+Claude Opus 5.5,twinmaskaddr,40,0,0,0,1,35,34,37,0,0,
+Claude Opus 5.5,twincheckaddr,40,0,0,0,0,35,35,37,40,1,
+GPT-6.1 sol,baseaddr,40,0,0,0,0,31,31,37,0,0,
+GPT-6.1 sol,twinaddr,40,7,5,35,5,1,0,37,0,0,
+GPT-6.1 sol,twinalladdr,40,0,0,0,0,19,19,37,0,0,
+GPT-6.1 sol,twinmaskaddr,40,0,0,0,31,26,8,37,0,0,
+GPT-6.1 sol,twincheckaddr,40,0,0,0,0,29,29,37,36,0,
